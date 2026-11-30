@@ -103,8 +103,11 @@ a { color: inherit; }
 .stage {
   position: sticky;
   top: 0;
+  /* Large viewport height: the screen with the phone's address bar hidden. With 100svh the
+     scene was sized for the shorter screen, so when the bar slid away on scroll a black strip
+     showed underneath. lvh never changes while scrolling, so nothing jumps or re-measures. */
   height: 100vh;
-  height: 100svh;
+  height: 100lvh;
   overflow: hidden;
   background:
     radial-gradient(ellipse 70% 60% at 30% 70%, rgba(120, 70, 30, 0.16), transparent 70%),
@@ -454,6 +457,8 @@ a { color: inherit; }
     right: 20px;
     top: auto;
     bottom: 5vh;
+    /* + the height of the phone's address bar, so the caption stays above it while the bar shows */
+    bottom: calc(5svh + 100lvh - 100svh);
     width: auto;
   }
   .caption__kicker { margin-bottom: 10px; }

@@ -24,7 +24,7 @@ window.FOCUS = {
           name: 'Interactive CV',
           type: 'Curriculum vitae',
           text: 'My CV as a single page. An animated world map follows my journey from South Africa to Spain, with my portfolio, past projects, experience, education and skills.',
-          url: 'https://debruynbrycedbb.github.io/Interactive-CV-Website/',
+          url: 'https://bdbexperience.site/',
           image: 'assets/frames/interactive-cv.jpg',
         },
         {
